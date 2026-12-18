@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="6706" tvg-name="ES┃ TELECINCO FHD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32ecb8ad14cc7791.png" group-title="IPTV",ES┃ TELECINCO FHD
+http://line.fullyhooked.nl:80/play/live.php?mac=00:1A:79:01:D2:3C&stream=568957&extension=ts&play_token=jK5hVSYmqo
+#EXTINF:-1 tvg-id="6707" tvg-name="ES┃ TELECINCO HD" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32ecb8ad14cc7791.png" group-title="IPTV",ES┃ TELECINCO HD
+http://line.fullyhooked.nl:80/play/live.php?mac=00:1A:79:01:D2:3C&stream=852261&extension=ts&play_token=58cUoIPbOT
+#EXTINF:-1 tvg-id="6708" tvg-name="ES┃ TELECINCO" tvg-logo="https://cover.mauve-cdn.net/LIVE/LOGOS/T1_32ecb8ad14cc7791.png" group-title="IPTV",ES┃ TELECINCO
+http://line.fullyhooked.nl:80/play/live.php?mac=00:1A:79:01:D2:3C&stream=895548&extension=ts&play_token=xSQaHVtViz
